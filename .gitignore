@@ -1,0 +1,30 @@
+# Virtual environments
+.env/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Environment variables
+.env.local
+.env.production
+
+# Application data
+data/*.json
+
+# User files
+workspace/
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
